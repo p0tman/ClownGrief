@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "clowngrief",
+  "version": "${version}",
+  "name": "ClownGrief",
+  "description": "Adds /ClownGrief <x> <z> [radius]: scatters nether portals at different heights that spit out TNT minecarts.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.clowngrief.ClownGriefMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
