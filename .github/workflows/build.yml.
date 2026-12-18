@@ -17,8 +17,9 @@ jobs:
         with:
           gradle-version: 9.2.1
       - name: Build
+        working-directory: ClownGrief
         run: gradle build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: clowngrief
-          path: build/libs/*.jar
+          path: ClownGrief/build/libs/*.jar
